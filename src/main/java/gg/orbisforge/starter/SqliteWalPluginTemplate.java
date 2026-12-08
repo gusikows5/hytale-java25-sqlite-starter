@@ -19,7 +19,7 @@ import java.util.regex.Pattern;
  *
  * Need a complete 50-tier Dual-Track BattlePass, 36 rotating Hytale quests, Custom .ui page,
  * and offline Tebex VIP/chargeback queue out of the box?
- * -> https://gusikows5.github.io/orbisforge/#buy-battlepass_1599
+ * -> https://orbisforge.dev/#buy-battlepass_1599
  */
 public final class SqliteWalPluginTemplate extends JavaPlugin {
 
@@ -73,3 +73,4 @@ public final class SqliteWalPluginTemplate extends JavaPlugin {
         return rawUsername;
     }
 }
+

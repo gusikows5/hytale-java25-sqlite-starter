@@ -6,8 +6,9 @@
   "Authors": [
     {
       "Name": "OrbisForge",
-      "Website": "https://gusikows5.github.io/orbisforge/"
+      "Website": "https://orbisforge.dev/"
     }
   ],
   "Main": "gg.orbisforge.starter.SqliteWalPluginTemplate"
 }
+

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hytale Java 25 Plugin JAR & Tebex Webhook Security Auditor (100% Python 3 Standard Library).
-Built by OrbisForge Studio — https://gusikows5.github.io/orbisforge/
+Built by OrbisForge Studio — https://orbisforge.dev/
 
 Commands:
   1. audit-jar <path/to/plugin.jar>
@@ -195,3 +195,4 @@ def main(argv: List[str] | None = None) -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
