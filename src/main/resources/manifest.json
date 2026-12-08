@@ -1,0 +1,13 @@
+{
+  "Group": "gg.orbisforge",
+  "Name": "HytaleSqliteWalStarter",
+  "Version": "1.0.0",
+  "Description": "Reference Hytale Java 25 SQLite WAL anti-dupe & Tebex command sanitization starter by OrbisForge.",
+  "Authors": [
+    {
+      "Name": "OrbisForge",
+      "Website": "https://gusikows5.github.io/orbisforge/"
+    }
+  ],
+  "Main": "gg.orbisforge.starter.SqliteWalPluginTemplate"
+}
